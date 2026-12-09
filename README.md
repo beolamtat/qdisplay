@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/beolamtat/qdisplay/releases/download/v0.1.0/QDisplay-0.1.0-AppleSilicon.dmg">
+  <a href="https://github.com/beolamtat/qdisplay/releases/download/v0.1.1/QDisplay-0.1.1-AppleSilicon.dmg">
     <img src="https://img.shields.io/badge/macOS-Apple%20Silicon%20(.dmg)-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Apple Silicon">
   </a>
 </p>
@@ -21,9 +21,9 @@
 
 | Hệ điều hành | Dòng máy | Định dạng | Link tải trực tiếp |
 | :--- | :--- | :---: | :--- |
-|  **macOS 13 trở lên** | **Mac Apple Silicon** (M1, M2, M4…) | `.dmg` | [Tải về QDisplay-0.1.0-AppleSilicon.dmg](https://github.com/beolamtat/qdisplay/releases/download/v0.1.0/QDisplay-0.1.0-AppleSilicon.dmg) |
+|  **macOS 13 trở lên** | **Mac Apple Silicon** (M1, M2, M4…) | `.dmg` | [Tải về QDisplay-0.1.1-AppleSilicon.dmg](https://github.com/beolamtat/qdisplay/releases/download/v0.1.1/QDisplay-0.1.1-AppleSilicon.dmg) |
 
-**Phiên bản đầu tiên v0.1.0**
+**Phiên bản mới nhất v0.1.1** — sửa lỗi khi dùng từ 2 màn hình ngoài trở lên, ứng dụng nhẹ hơn. [Xem thay đổi](https://github.com/beolamtat/qdisplay/releases/tag/v0.1.1)
 
 ---
 
@@ -38,14 +38,14 @@
   - Thoát ứng dụng, ứng dụng bị lỗi hoặc bị Force Quit → màn hình MacBook và đèn bàn phím được bật lại tự động.
   - Khởi động lại máy → mọi thứ trở về bình thường.
 - **Giữ lựa chọn của bạn** khi máy ngủ / thức, khoá / mở khoá màn hình, gập / mở nắp.
-- **Nhẹ & riêng tư**: ~0,7 MB, không cần quyền Accessibility, không cần quyền quản trị, không kết nối mạng.
+- **Nhẹ & riêng tư**: ~0,4 MB, không cần quyền Accessibility, không cần quyền quản trị, không kết nối mạng.
 - **Khởi động cùng máy** (tuỳ chọn).
 
 ---
 
 ## 🚀 Hướng dẫn cài đặt
 
-1. [Tải QDisplay-0.1.0-AppleSilicon.dmg](https://github.com/beolamtat/qdisplay/releases/download/v0.1.0/QDisplay-0.1.0-AppleSilicon.dmg).
+1. [Tải QDisplay-0.1.1-AppleSilicon.dmg](https://github.com/beolamtat/qdisplay/releases/download/v0.1.1/QDisplay-0.1.1-AppleSilicon.dmg).
 2. Mở file `.dmg`, kéo **QDisplay** vào thư mục **Applications**.
 3. Mở **QDisplay** từ thư mục Applications. Biểu tượng 💻 xuất hiện trên thanh menu.
 
